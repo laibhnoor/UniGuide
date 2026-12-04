@@ -1,0 +1,14 @@
+{
+  "description": "Harder retrieval set: abbreviations (CH, XF, SGC, DBS/FBS), paraphrase with little lexical overlap, and semantic questions. Same schema/rules as retrieval_eval.json; gold phrases are copied from the handbooks.",
+  "university": "nust",
+  "items": [
+    {"level": "ug", "question": "What grade do I get if my attendance is poor?", "gold": "awarded XF grade in that subject"},
+    {"level": "ug", "question": "How many courses can I take in the summer term?", "gold": "maximum of two courses (three courses in exceptional circumstances)"},
+    {"level": "ug", "question": "Who decides whether an incomplete grade is justified by illness?", "gold": "acceptable reasons approved by the DBS/FBS"},
+    {"level": "ug", "question": "Is there anywhere to get confidential mental health screening?", "gold": "Hosla Bot is a confidential, 24/7 self-screening tool"},
+    {"level": "pg", "question": "How quickly must the SGC settle a student's complaint?", "gold": "within a maximum of 15 working days"},
+    {"level": "pg", "question": "Who makes up the SGC?", "gold": "Head (1x Senior Faculty)"},
+    {"level": "pg", "question": "What if a doctoral student fails the qualifying test two times?", "gold": "Fails twice in any part of the qualifying examination"},
+    {"level": "pg", "question": "How long does a PhD candidate get to clear both qualifier parts?", "gold": "within 12 months"}
+  ]
+}

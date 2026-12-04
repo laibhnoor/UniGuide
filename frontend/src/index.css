@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Dark mode is driven by a `dark` class on <html> (set by useTheme / the inline script in index.html),
+   not by the OS media query, so the user's manual choice always wins. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+    color-scheme: light; /* native scrollbars and form controls match the theme */
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  /* Respect users who prefer reduced motion. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

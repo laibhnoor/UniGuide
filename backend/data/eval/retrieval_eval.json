@@ -1,0 +1,22 @@
+{
+  "description": "Retrieval evaluation. A hit means a retrieved chunk's text contains `gold` (a phrase copied from the handbook). Questions are paraphrased, not copied, so lexical overlap with the gold passage is limited.",
+  "university": "nust",
+  "items": [
+    {"level": "ug", "question": "What attendance do I need to be allowed to sit the final exam?", "gold": "attendance is less than 75%"},
+    {"level": "ug", "question": "Can I ask for my answer book to be reassessed?", "gold": "shall not be reassessed under any circumstances"},
+    {"level": "ug", "question": "When will a student be put on academic probation?", "gold": "CGPA is less than 2.00, and s/he does not qualify for withdrawal"},
+    {"level": "ug", "question": "What happens if a student hands in work that someone else did?", "gold": "it is plagiarism, cause for formal school discipline"},
+    {"level": "ug", "question": "How many credit hours can I take in a regular semester?", "gold": "minimum of 15 to a maximum of 18 CHs"},
+    {"level": "ug", "question": "What counts as academic dishonesty?", "gold": "Academic dishonesty is an act of fraud"},
+    {"level": "ug", "question": "What is the longest time allowed to complete a bachelor's degree?", "gold": "minimum and maximum duration of all above-mentioned programmes except Bachelor of Architecture is 4 and 7 years"},
+    {"level": "ug", "question": "Is there a dress code on campus?", "gold": "Clothes should not distract from the learning environment"},
+    {"level": "ug", "question": "What declaration about originality must students sign when using generative AI?", "gold": "declare on oath that the research work presented in my UG/MS/PhD project/thesis"},
+    {"level": "pg", "question": "When is a postgraduate student placed on probation?", "gold": "CGPA is less than 3.00 but greater than or equal to 2.00"},
+    {"level": "pg", "question": "Under what conditions can a PhD student be removed from the programme?", "gold": "CGPA remains below 3.50 on completion of coursework"},
+    {"level": "pg", "question": "What attendance level stops me from taking the final exam?", "gold": "attendance is less than 75%"},
+    {"level": "pg", "question": "What score is needed to pass each paper of the PhD comprehensive exam?", "gold": "minimum of 65% marks"},
+    {"level": "pg", "question": "Is there a penalty for handing in the bound thesis late?", "gold": "Rs. 5000 per month"},
+    {"level": "pg", "question": "Who has to approve a master's research topic?", "gold": "agreed to by the student and the research Supervisor/Advisor"},
+    {"level": "pg", "question": "What GPA do I need in 800 and 900 level courses for a PhD?", "gold": "3.5 out of 4.0 in the 18 credit hours"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Questions the handbooks do NOT answer. The assistant must abstain (no guessed policy). `absent_terms` are checked by a test to be genuinely missing from the handbook text, so these stay valid out-of-scope questions.",
+  "items": [
+    {"question": "What was the closing merit for admission into SEECS last year?", "universities": ["nust"], "level": "ug", "absent_terms": ["closing merit"]},
+    {"question": "What is the policy on cryptocurrency mining in hostel rooms?", "universities": ["nust"], "level": "ug", "absent_terms": ["cryptocurrency", "bitcoin"]},
+    {"question": "How do I apply for a Canadian study permit after graduating?", "universities": ["nust"], "level": "pg", "absent_terms": ["canada"]},
+    {"question": "What will the weather be like on campus next week?", "universities": ["nust"], "absent_terms": ["weather"]},
+    {"question": "Who won the cricket match between NUST and another university?", "universities": ["nust"], "absent_terms": ["cricket"]},
+    {"question": "How much is the parking fee for students' cars?", "universities": ["nust"], "level": "ug", "absent_terms": ["parking fee"]},
+    {"question": "What is the Fulbright scholarship CGPA requirement?", "universities": ["nust"], "level": "pg", "absent_terms": ["fulbright"]},
+    {"question": "What is the attendance policy at UOG?", "universities": ["uog"], "level": "ug", "expect_reason": "no_sources"}
+  ]
+}
