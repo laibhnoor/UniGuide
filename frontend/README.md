@@ -24,7 +24,7 @@ by other Vite projects.
 | Command | What it does |
 |---|---|
 | `npm run dev` | dev server with hot reload |
-| `npm test` | Vitest + Testing Library (54 tests) |
+| `npm test` | Vitest + Testing Library (66 tests) |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run build` | type-check, then production build into `dist/` |
 

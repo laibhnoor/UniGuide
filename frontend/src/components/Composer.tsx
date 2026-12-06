@@ -52,7 +52,7 @@ export function Composer({ onSend, disabled }: Props) {
             e.target.style.height = `${Math.min(e.target.scrollHeight, 160)}px`;
           }}
           onKeyDown={onKeyDown}
-          placeholder="Ask about attendance, grading, probation, withdrawal…"
+          placeholder="Ask about a handbook policy…"
           className="max-h-40 min-h-[2.5rem] flex-1 resize-none bg-transparent px-2 py-2 text-base outline-none placeholder:text-neutral-400"
           aria-describedby="question-count"
         />
